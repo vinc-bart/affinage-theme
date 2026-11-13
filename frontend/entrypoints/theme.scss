@@ -99,6 +99,35 @@ cart-free-sample {
 	}
 }
 
+/* Dawn swaps the cheese-family menu for the hamburger below 990px.
+   From tablet width up, keep the desktop header layout: wordmark, families, icons. */
+@media screen and (min-width: 750px) and (max-width: 989px) {
+	.header--middle-left:not(.drawer-menu) {
+		grid-template-areas: "heading navigation icons";
+		grid-template-columns: auto auto 1fr;
+		column-gap: 2rem;
+	}
+
+	.header--middle-left:not(.drawer-menu) header-drawer {
+		display: none;
+	}
+
+	.header--middle-left:not(.drawer-menu) .header__inline-menu {
+		display: block;
+		margin-left: 0;
+	}
+
+	.header--middle-left:not(.drawer-menu) .header__heading,
+	.header--middle-left:not(.drawer-menu) .header__heading-link {
+		justify-self: start;
+		text-align: left;
+	}
+
+	.header--middle-left:not(.drawer-menu) .header__heading-link {
+		margin-left: -0.75rem;
+	}
+}
+
 .cart-shipping-progress {
 	margin-bottom: 1rem;
 	padding: 0.85rem 0 0.25rem;
