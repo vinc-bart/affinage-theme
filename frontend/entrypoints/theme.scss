@@ -80,6 +80,25 @@ cart-free-sample {
 	letter-spacing: -0.02em;
 }
 
+/* Header wordmark: .header__heading is line-height 0 for logo images, so set one here. */
+.header__wordmark {
+	display: inline-block;
+	font-family: var(--font-heading-family);
+	font-style: var(--font-heading-style);
+	font-weight: var(--font-heading-weight);
+	font-size: calc(var(--font-heading-scale) * 2.2rem);
+	line-height: 1.2;
+	letter-spacing: 0.01em;
+	white-space: nowrap;
+	color: rgb(var(--color-foreground));
+}
+
+@media screen and (min-width: 990px) {
+	.header__wordmark {
+		font-size: calc(var(--font-heading-scale) * 2.6rem);
+	}
+}
+
 .cart-shipping-progress {
 	margin-bottom: 1rem;
 	padding: 0.85rem 0 0.25rem;

@@ -176,7 +176,7 @@
 						}}
 					</div>
 				{%- else -%}
-					<span class="h2">{{ shop.name }}</span>
+					{% render 'header-wordmark' %}
 				{%- endif -%}
 			</a>
 			{%- if request.page_type == 'index' -%}
@@ -219,7 +219,7 @@
 						}}
 					</div>
 				{%- else -%}
-					<span class="h2">{{ shop.name }}</span>
+					{% render 'header-wordmark' %}
 				{%- endif -%}
 			</a>
 			{%- if request.page_type == 'index' -%}
