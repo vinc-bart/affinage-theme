@@ -17,9 +17,20 @@
 						"text": "The best cheeses, aged in our cave",
 						"link": ""
 					}
+				},
+				"announcement-cold-shipping": {
+					"type": "announcement",
+					"settings": {
+						"text": "Expédié froid le jour même",
+						"link": ""
+					}
 				}
 			},
-			"block_order": ["free_shipping", "announcement-cheese"],
+			"block_order": [
+				"free_shipping",
+				"announcement-cheese",
+				"announcement-cold-shipping"
+			],
 			"settings": {
 				"auto_rotate": true,
 				"change_slides_speed": 5
