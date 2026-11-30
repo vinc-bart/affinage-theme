@@ -1,0 +1,26 @@
+{% comment %}
+	Hand-drawn mark for a cheese family, matched on the collection handle.
+	Renders nothing when the handle is not one of the four families.
+
+	Accepts:
+	- collection_handle: {String}
+
+	Usage:
+	{% render 'cheese-family-icon', collection_handle: link.object.handle %}
+{% endcomment %}
+
+{%- capture icon -%}
+	{%- case collection_handle -%}
+		{%- when 'fromages-pate-molle' -%}
+			{{- 'icon-cheese-soft.svg' | inline_asset_content -}}
+		{%- when 'fromages-pate-pressee-cuite' -%}
+			{{- 'icon-cheese-pressed.svg' | inline_asset_content -}}
+		{%- when 'fromages-bleus' -%}
+			{{- 'icon-cheese-blue.svg' | inline_asset_content -}}
+		{%- when 'fromages-chevre' -%}
+			{{- 'icon-cheese-goat.svg' | inline_asset_content -}}
+	{%- endcase -%}
+{%- endcapture -%}
+{%- if icon != blank -%}
+	<span class="cheese-family-icon" aria-hidden="true">{{ icon }}</span>
+{%- endif -%}

@@ -88,6 +88,9 @@
 							aria-current="page"
 						{% endif %}
 					>
+						{%- if link.type == 'collection_link' -%}
+							{%- render 'cheese-family-icon', collection_handle: link.object.handle -%}
+						{%- endif -%}
 						<span
 							{%- if link.current %}
 								class="header__active-menu-item"

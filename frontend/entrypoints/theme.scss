@@ -128,6 +128,50 @@ cart-free-sample {
 	}
 }
 
+/* Hand-drawn marks beside the cheese-family titles in the header menu. */
+.header__inline-menu > .list-menu--inline > li > .header__menu-item {
+	display: inline-flex;
+	align-items: center;
+	white-space: nowrap;
+}
+
+.cheese-family-icon {
+	display: inline-flex;
+	flex: 0 0 auto;
+	width: 2.6rem;
+	height: 2.6rem;
+	margin-right: 0.6rem;
+}
+
+.cheese-family-icon svg {
+	display: block;
+	width: 100%;
+	height: 100%;
+}
+
+.header__menu-item:hover span.cheese-family-icon {
+	text-decoration: none;
+}
+
+@media screen and (min-width: 750px) and (max-width: 989px) {
+	.header__inline-menu > .list-menu--inline > li > .header__menu-item {
+		padding-left: 0.6rem;
+		padding-right: 0.6rem;
+	}
+
+	.cheese-family-icon {
+		width: 2rem;
+		height: 2rem;
+		margin-right: 0.4rem;
+	}
+}
+
+.menu-drawer__menu-item .cheese-family-icon {
+	width: 3rem;
+	height: 3rem;
+	margin-right: 1rem;
+}
+
 .cart-shipping-progress {
 	margin-bottom: 1rem;
 	padding: 0.85rem 0 0.25rem;

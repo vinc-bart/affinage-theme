@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="cheese-family-icon__svg" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+	<path
+		fill="#EED6A4"
+		stroke="#C4833A"
+		stroke-width="1.7"
+		stroke-linejoin="round"
+		stroke-linecap="round"
+		d="M8.2 24.2C14.4 15.2 26.2 9.4 38.6 10.6c2.2.2 3.6 2.2 3.2 4.4l-2.2 19.6c-.4 2.4-2.6 3.8-4.8 3.2C24.6 35.6 14.4 30.6 8.2 24.2Z"
+	/>
+	<path
+		fill="none"
+		stroke="#3E948C"
+		stroke-width="1.65"
+		stroke-linecap="round"
+		d="M16.2 18.8c5.4-1.6 8.6 1.4 14.8-.2M15.2 27.4c6.2 1.8 10.2-.8 17.2 2.4"
+	/>
+	<ellipse cx="33.6" cy="23.2" rx="1.45" ry="1.05" fill="#3E948C" transform="rotate(-16 33.6 23.2)" />
+	<ellipse cx="20.2" cy="23.4" rx="1.2" ry="0.95" fill="#3E948C" />
+	<ellipse cx="28.4" cy="31.6" rx="1.35" ry="1" fill="#3E948C" transform="rotate(14 28.4 31.6)" />
+	<ellipse cx="25.6" cy="23.6" rx="2.15" ry="1.55" fill="#EED6A4" stroke="#C4833A" stroke-width="1.2" transform="rotate(-8 25.6 23.6)" />
+</svg>

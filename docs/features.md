@@ -81,6 +81,21 @@ Gift product pages use the `free-gift` tag and redirect home. Keep a real catalo
 
 Rotating slides for free shipping / rewards messaging and static announcements (returns, etc.). Cart-aware copy lives in the `free_shipping` block type and updates when the cart changes.
 
+## Header cheese family icons
+
+The four cheese-family links in the header (desktop menu from 750px, and the drawer below that) show a small hand-drawn mark to the left of the title. The mark is chosen from the collection handle, so renaming or translating the menu label does not drop it.
+
+| Family  | Collection handle             | Asset                                                                 |
+| ------- | ----------------------------- | --------------------------------------------------------------------- |
+| Soft    | `fromages-pate-molle`         | [`assets/icon-cheese-soft.svg`](../assets/icon-cheese-soft.svg)       |
+| Pressed | `fromages-pate-pressee-cuite` | [`assets/icon-cheese-pressed.svg`](../assets/icon-cheese-pressed.svg) |
+| Blue    | `fromages-bleus`              | [`assets/icon-cheese-blue.svg`](../assets/icon-cheese-blue.svg)       |
+| Goat    | `fromages-chevre`             | [`assets/icon-cheese-goat.svg`](../assets/icon-cheese-goat.svg)       |
+
+[`snippets/cheese-family-icon.liquid`](../snippets/cheese-family-icon.liquid) maps the handle to the SVG and renders nothing for any other link. It is used by the top-level links in [`snippets/header-dropdown-menu.liquid`](../snippets/header-dropdown-menu.liquid) and [`snippets/header-drawer.liquid`](../snippets/header-drawer.liquid).
+
+To add a family: draw another SVG in `assets/` in the same amber-outline style (`#C4833A`), then add a `when` branch in the snippet.
+
 ## Product cards: hover image and quick add
 
 - Second image on hover and in-card quick add: [`frontend/components/CardQuickAdd.js`](../frontend/components/CardQuickAdd.js), [`frontend/components/CardQuickAdd.scss`](../frontend/components/CardQuickAdd.scss)
