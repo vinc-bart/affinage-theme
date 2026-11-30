@@ -96,6 +96,10 @@ The four cheese-family links in the header (desktop menu from 750px, and the dra
 
 To add a family: draw another SVG in `assets/` in the same amber-outline style (`#C4833A`), then add a `when` branch in the snippet.
 
+## Floating header
+
+At the top of the page the cream header is full width under the announcement bar. Once it reaches the top of the viewport it stays visible, inset from the top and sides, so the page shows through around it. The announcement bar scrolls away. Opening the mobile drawer removes the inset so the drawer stays full width.
+
 ## Product cards: hover image and quick add
 
 - Second image on hover and in-card quick add: [`frontend/components/CardQuickAdd.js`](../frontend/components/CardQuickAdd.js), [`frontend/components/CardQuickAdd.scss`](../frontend/components/CardQuickAdd.scss)
