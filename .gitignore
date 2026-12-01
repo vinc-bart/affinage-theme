@@ -39,3 +39,4 @@ snippets/vite-tag.liquid
 assets/manifest.json
 assets/theme.*.min.css
 assets/theme.*.min.js
+assets/password.*.min.css
