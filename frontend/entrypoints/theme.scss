@@ -51,6 +51,18 @@ cart-free-sample {
 	letter-spacing: 0.01em;
 }
 
+/* Tailwind's svg { display: block } drops the collection arrow under the name. */
+.collection-list .collection-card-wrapper .card__heading .icon-wrap {
+	display: inline-flex;
+	align-items: center;
+	vertical-align: middle;
+}
+
+.collection-list .collection-card-wrapper .card__heading .icon-arrow {
+	display: inline-block;
+	vertical-align: middle;
+}
+
 .card-wrapper .price {
 	margin-top: 0.35rem;
 	letter-spacing: 0.02em;
