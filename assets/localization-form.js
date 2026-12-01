@@ -103,9 +103,22 @@ if (!customElements.get('localization-form')) {
       }
 
       onItemClick(event) {
+        const link = event.currentTarget;
+        const localeUrl = link.getAttribute('href');
+
+        if (link.hasAttribute('hreflang') && localeUrl && localeUrl !== '#') {
+          event.preventDefault();
+          const target = new URL(localeUrl, window.location.href);
+          const current = new URL(window.location.href);
+          if (!target.search && current.search) target.search = current.search;
+          if (!target.hash && current.hash) target.hash = current.hash;
+          window.location.assign(target.href);
+          return;
+        }
+
         event.preventDefault();
         const form = this.querySelector('form');
-        this.elements.input.value = event.currentTarget.dataset.value;
+        this.elements.input.value = link.dataset.value;
         if (form) form.submit();
       }
 

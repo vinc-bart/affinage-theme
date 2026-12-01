@@ -3,7 +3,31 @@
 
 	Accepts:
 	  - localPosition: pass in the position in which the form is coming up to create specific IDs
+
+	Each language links to its locale URL (for example /en). The localization form
+	POST is rejected by the theme dev proxy, while these URLs render the locale.
 {%- endcomment -%}
+
+{%- liquid
+	assign current_root = localization.language.root_url
+	assign current_path = request.path
+	assign bare_path = current_path
+
+	if current_root != '/'
+		assign root_size = current_root | size
+		assign path_start = current_path | slice: 0, root_size
+		assign next_char = current_path | slice: root_size, 1
+
+		if path_start == current_root
+			if next_char == blank or next_char == '/'
+				assign bare_path = current_path | slice: root_size, 2000
+				if bare_path == blank
+					assign bare_path = '/'
+				endif
+			endif
+		endif
+	endif
+-%}
 
 <div class="disclosure">
 	<button
@@ -18,30 +42,20 @@
 	</button>
 	<div class="disclosure__list-wrapper language-selector" hidden>
 		<ul id="{{ localPosition }}List" role="list" class="disclosure__list list-unstyled">
+			{%- liquid
+				assign language_order = 'fr,en,es' | split: ','
+			-%}
+			{%- for code in language_order -%}
+				{%- for language in localization.available_languages -%}
+					{%- if language.iso_code == code -%}
+						{%- render 'language-localization-option', language: language, bare_path: bare_path -%}
+					{%- endif -%}
+				{%- endfor -%}
+			{%- endfor -%}
 			{%- for language in localization.available_languages -%}
-				<li class="disclosure__item" tabindex="-1">
-					<a
-						class="link link--text disclosure__link caption-large focus-inset"
-						href="#"
-						hreflang="{{ language.iso_code }}"
-						lang="{{ language.iso_code }}"
-						{% if language.iso_code == localization.language.iso_code %}
-							aria-current="true"
-						{% endif %}
-						data-value="{{ language.iso_code }}"
-					>
-						<span
-							{% if language.iso_code != localization.language.iso_code %}
-								class="visibility-hidden"
-							{% endif %}
-						>
-							{{- 'icon-checkmark.svg' | inline_asset_content -}}
-						</span>
-						<span>
-							{{ language.endonym_name | capitalize }}
-						</span>
-					</a>
-				</li>
+				{%- unless language_order contains language.iso_code -%}
+					{%- render 'language-localization-option', language: language, bare_path: bare_path -%}
+				{%- endunless -%}
 			{%- endfor -%}
 		</ul>
 	</div>
