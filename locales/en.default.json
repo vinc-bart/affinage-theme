@@ -285,7 +285,6 @@
       "free_sample_unlocked": "Free samples unlocked",
       "rewards_unlocked": "All cart rewards unlocked"
     },
-
     "header": {
       "announcement": "Announcement",
       "menu": "Menu",
@@ -404,6 +403,119 @@
       "min_error": "This item has a minimum of {{ min }}",
       "max_error": "This item has a maximum of {{ max }}",
       "step_error": "You can only add this item in increments of {{ step }}"
+    },
+    "maison": {
+      "menu": {
+        "fromages_pate_molle": "Soft",
+        "fromages_pate_pressee_cuite": "Pressed",
+        "fromages_bleus": "Blue",
+        "fromages_chevre": "Goat"
+      },
+      "collections": {
+        "featured": {
+          "title": "Featured cheeses",
+          "description": "A selection from the Maison Affinage cave — soft, pressed, blue, and goat cheeses."
+        }
+      },
+      "announcements": {
+        "announcement_cheese": "The best cheeses, aged in our cave",
+        "announcement_cold_shipping": "Shipped cold the same day"
+      },
+      "chrome": {
+        "footer": {
+          "footer_0": {
+            "heading": "Quick links"
+          },
+          "footer_1": {
+            "heading": "Info"
+          },
+          "footer_2": {
+            "heading": "Our house",
+            "subtext": "<p>Cheeses chosen from small producers, finished in our cave, cut to order, and shipped cold.</p>"
+          },
+          "newsletter_heading": "Subscribe to our emails"
+        }
+      },
+      "index": {
+        "hero_background_slider": {
+          "text": "Cheeses aged in our cave, cut to order, and shipped cold.",
+          "button": "Shop the cave"
+        },
+        "promises": {
+          "title": "From our atelier",
+          "column1": {
+            "title": "Cave-aged",
+            "text": "<p>Slow affinage under controlled humidity until each wheel is ready to cut.</p>"
+          },
+          "column2": {
+            "title": "Cold shipping",
+            "text": "<p>Insulated packs leave our atelier the same day so soft rinds arrive intact.</p>"
+          },
+          "column3": {
+            "title": "Pairing notes",
+            "text": "<p>Every cheese ships with a short note on milk, texture, and what to pour beside it.</p>"
+          }
+        },
+        "collection_list": {
+          "title": "Cheese families"
+        },
+        "slider_products": {
+          "title": "From the cave this week",
+          "description": "A rotating cut of soft, pressed, blue, and goat cheeses."
+        },
+        "brand_story": {
+          "heading": "Affinage, not shortcuts",
+          "text": "<p>Maison Affinage selects wheels from small producers, then finishes them in our cave until the rind, paste, and perfume are in balance. We cut to order — never vacuum-packed weeks ahead.</p>",
+          "button": "Discover our approach"
+        },
+        "newsletter": {
+          "heading": "Cave notes",
+          "paragraph": "<p>Seasonal arrivals, tasting tips, and cold-ship windows — a short letter from the atelier.</p>"
+        }
+      },
+      "product": {
+        "promises": {
+          "title": "How we ship cheese",
+          "column_0": {
+            "title": "Cold pack",
+            "text": "<p>Insulated packaging and ice packs keep soft rinds and blues at the right temperature in transit.</p>"
+          },
+          "column_1": {
+            "title": "Storage",
+            "text": "<p>Wrap in cheese paper or waxed paper, refrigerate, and finish within a few days of opening.</p>"
+          },
+          "column_2": {
+            "title": "Pairing",
+            "text": "<p>Each cut includes a short note — milk, texture, and what to pour or serve beside it.</p>"
+          }
+        },
+        "related_products": {
+          "heading": "You may also like"
+        },
+        "main": {
+          "collapsible_row_0": {
+            "heading": "Milk & origin",
+            "content": "<p>Ask our counter for the producer, milk type, and aging for this cut.</p>"
+          },
+          "collapsible_row_1": {
+            "heading": "Shipping & storage",
+            "content": "<p>Ships cold-packed. Keep refrigerated and bring to room temperature 30 minutes before serving.</p>"
+          },
+          "collapsible_row_2": {
+            "heading": "Pairing",
+            "content": "<p>See the tasting note on each product for wine, bread, and fruit ideas.</p>"
+          },
+          "share": {
+            "label": "Share"
+          }
+        }
+      },
+      "cart": {
+        "slider_products": {
+          "title": "Complete your board",
+          "description": "Add a soft, blue, or goat cheese to round out the order."
+        }
+      }
     }
   },
   "localization": {

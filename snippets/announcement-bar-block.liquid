@@ -117,7 +117,13 @@
 				>
 			{%- endif -%}
 			<p class="announcement-bar__message h5">
-				<span>{{ block.settings.text | escape }}</span>
+				{%- liquid
+					assign announcement_key = 'sections.maison.announcements.' | append: block.id | replace: '-', '_'
+				-%}
+				{%- capture announcement_text -%}
+					{%- render 'localized', value: block.settings.text, key: announcement_key -%}
+				{%- endcapture -%}
+				<span>{{ announcement_text | strip | escape }}</span>
 				{%- if block.settings.link != blank -%}
 					{{- 'icon-arrow.svg' | inline_asset_content -}}
 				{%- endif -%}

@@ -326,6 +326,7 @@
       "free_sample_remaining_html": "Plus que {{ amount }} pour les échantillons offerts.",
       "free_sample_unlocked": "Échantillons offerts débloqués.",
       "rewards_unlocked": "Toutes les récompenses panier sont débloquées.",
+      "pairing_title": "Ajouter un accord",
       "free_gift_badge": "Cadeau offert",
       "free_gift_add_again": "Ajouter à nouveau le cadeau",
       "free_sample_badge": "Échantillon offert",
@@ -414,6 +415,119 @@
       "min_error": "Cet article a un minimum de {{ min }}",
       "max_error": "Cet article a un maximum de {{ max }}",
       "step_error": "Vous pouvez ajouter cet article uniquement par incréments de {{ step }}"
+    },
+    "maison": {
+      "menu": {
+        "fromages_pate_molle": "Molle",
+        "fromages_pate_pressee_cuite": "Pressée",
+        "fromages_bleus": "Bleu",
+        "fromages_chevre": "Chèvre"
+      },
+      "collections": {
+        "featured": {
+          "title": "Fromages de la cave",
+          "description": "Une sélection de la cave Maison Affinage : pâtes molles, pressées, bleus et chèvres."
+        }
+      },
+      "announcements": {
+        "announcement_cheese": "Les meilleurs fromages, affinés dans notre cave",
+        "announcement_cold_shipping": "Expédié froid le jour même"
+      },
+      "chrome": {
+        "footer": {
+          "footer_0": {
+            "heading": "Liens rapides"
+          },
+          "footer_1": {
+            "heading": "Infos"
+          },
+          "footer_2": {
+            "heading": "Notre maison",
+            "subtext": "<p>Des fromages choisis chez de petits producteurs, affinés dans notre cave, coupés à la commande et expédiés au froid.</p>"
+          },
+          "newsletter_heading": "Inscrivez-vous à nos e-mails"
+        }
+      },
+      "index": {
+        "hero_background_slider": {
+          "text": "Des fromages affinés dans notre cave, coupés à la commande et expédiés au froid.",
+          "button": "Entrer dans la cave"
+        },
+        "promises": {
+          "title": "Depuis notre atelier",
+          "column1": {
+            "title": "Affiné en cave",
+            "text": "<p>Un affinage lent, sous hygrométrie contrôlée, jusqu'à ce que chaque meule soit prête à être coupée.</p>"
+          },
+          "column2": {
+            "title": "Expédition froide",
+            "text": "<p>Des colis isothermes quittent l'atelier le jour même, pour que les croûtes fleuries arrivent intactes.</p>"
+          },
+          "column3": {
+            "title": "Notes d'accord",
+            "text": "<p>Chaque fromage part avec une courte note sur le lait, la texture, et ce qu'il faut verser à côté.</p>"
+          }
+        },
+        "collection_list": {
+          "title": "Familles de fromages"
+        },
+        "slider_products": {
+          "title": "Cette semaine dans la cave",
+          "description": "Une sélection tournante de pâtes molles, pressées, bleus et chèvres."
+        },
+        "brand_story": {
+          "heading": "L'affinage, sans raccourci",
+          "text": "<p>Maison Affinage choisit des meules chez de petits producteurs, puis les finit dans notre cave jusqu'à l'équilibre de la croûte, de la pâte et du parfum. Nous coupons à la commande, jamais sous vide des semaines à l'avance.</p>",
+          "button": "Découvrir notre approche"
+        },
+        "newsletter": {
+          "heading": "Carnet de cave",
+          "paragraph": "<p>Arrivages de saison, conseils de dégustation et fenêtres d'expédition au froid : une courte lettre de l'atelier.</p>"
+        }
+      },
+      "product": {
+        "promises": {
+          "title": "Comment nous expédions le fromage",
+          "column_0": {
+            "title": "Emballage froid",
+            "text": "<p>Des emballages isothermes et des pains de glace gardent les croûtes fleuries et les bleus à la bonne température pendant le transport.</p>"
+          },
+          "column_1": {
+            "title": "Conservation",
+            "text": "<p>Enveloppez dans du papier à fromage ou du papier ciré, gardez au frais, et terminez dans les jours qui suivent l'ouverture.</p>"
+          },
+          "column_2": {
+            "title": "Accord",
+            "text": "<p>Chaque pièce part avec une courte note : lait, texture, et ce qu'il faut servir à côté.</p>"
+          }
+        },
+        "related_products": {
+          "heading": "Vous aimerez aussi"
+        },
+        "main": {
+          "collapsible_row_0": {
+            "heading": "Lait et origine",
+            "content": "<p>Demandez-nous le producteur, le type de lait et l'affinage de cette pièce.</p>"
+          },
+          "collapsible_row_1": {
+            "heading": "Expédition et conservation",
+            "content": "<p>Expédié en colis froid. Gardez au réfrigérateur et sortez 30 minutes avant de servir.</p>"
+          },
+          "collapsible_row_2": {
+            "heading": "Accord",
+            "content": "<p>La note de dégustation de chaque produit indique le vin, le pain et les fruits à associer.</p>"
+          },
+          "share": {
+            "label": "Partager"
+          }
+        }
+      },
+      "cart": {
+        "slider_products": {
+          "title": "Complétez le plateau",
+          "description": "Ajoutez une pâte molle, un bleu ou un chèvre pour équilibrer la commande."
+        }
+      }
     }
   },
   "localization": {
@@ -500,6 +614,7 @@
       "last_name": "Nom de famille",
       "email": "E-mail",
       "password": "Mot de passe",
+      "occupation": "Profession",
       "submit": "Créer"
     },
     "reset_password": {

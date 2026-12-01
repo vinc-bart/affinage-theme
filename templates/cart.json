@@ -24,8 +24,8 @@
 		"slider_products": {
 			"type": "slider-products",
 			"settings": {
-				"title": "Complete your board",
-				"description": "Add a soft, blue, or goat cheese to round out the order.",
+				"title": "Complétez le plateau",
+				"description": "Ajoutez une pâte molle, un bleu ou un chèvre pour équilibrer la commande.",
 				"collection": "featured",
 				"max_collection": 8,
 				"heading_size": "h2",

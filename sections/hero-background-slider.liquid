@@ -76,7 +76,12 @@
 			{%- endif -%}
 			{%- if section.settings.text != blank -%}
 				<div class="banner__text rte body">
-					<p>{{ section.settings.text }}</p>
+					<p>
+						{%- render 'localized',
+							value: section.settings.text,
+							key: 'sections.maison.index.hero_background_slider.text'
+						-%}
+					</p>
 				</div>
 			{%- endif -%}
 			{%- if section.settings.button_label != blank -%}
@@ -90,7 +95,13 @@
 						{% endif %}
 						class="button{% if section.settings.button_style_secondary %} button--secondary{% else %} button--primary{% endif %}"
 					>
-						{{- section.settings.button_label | escape -}}
+						{%- capture hero_button -%}
+							{%- render 'localized',
+								value: section.settings.button_label,
+								key: 'sections.maison.index.hero_background_slider.button'
+							-%}
+						{%- endcapture -%}
+						{{- hero_button | strip | escape -}}
 					</a>
 				</div>
 			{%- endif -%}

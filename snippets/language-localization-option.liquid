@@ -1,0 +1,40 @@
+{%- comment -%}
+	One language link in the localization picker.
+
+	Accepts:
+	- language: {ShopLocale}
+	- bare_path: {String} current path without a locale prefix
+{%- endcomment -%}
+
+{%- liquid
+	if language.root_url == '/'
+		assign language_url = bare_path
+	elsif bare_path == '/'
+		assign language_url = language.root_url
+	else
+		assign language_url = language.root_url | append: bare_path
+	endif
+-%}
+<li class="disclosure__item" tabindex="-1">
+	<a
+		class="link link--text disclosure__link caption-large focus-inset"
+		href="{{ language_url }}"
+		hreflang="{{ language.iso_code }}"
+		lang="{{ language.iso_code }}"
+		{% if language.iso_code == localization.language.iso_code %}
+			aria-current="true"
+		{% endif %}
+		data-value="{{ language.iso_code }}"
+	>
+		<span
+			{% if language.iso_code != localization.language.iso_code %}
+				class="visibility-hidden"
+			{% endif %}
+		>
+			{{- 'icon-checkmark.svg' | inline_asset_content -}}
+		</span>
+		<span>
+			{{ language.endonym_name | capitalize }}
+		</span>
+	</a>
+</li>

@@ -4,15 +4,22 @@
 	<script src="{{ 'product-form.js' | asset_url }}" defer="defer"></script>
 {%- endif -%}
 
+{%- liquid
+	assign section_key = section.id | split: '__' | last | replace: '-', '_'
+	assign slider_title_key = 'sections.maison.' | append: template.name | append: '.' | append: section_key | append: '.title'
+	assign slider_description_key = 'sections.maison.' | append: template.name | append: '.' | append: section_key | append: '.description'
+-%}
 <div class="slider-products-section page-width color-{{ section.settings.color_scheme }}">
 	{% if section.settings.title != blank %}
 		<h2 class="slider-products__heading {{ section.settings.heading_size }}">
-			{{ section.settings.title }}
+			{%- render 'localized', value: section.settings.title, key: slider_title_key -%}
 		</h2>
 	{% endif %}
 
 	{% if section.settings.description != blank %}
-		<p class="slider-products__description">{{ section.settings.description }}</p>
+		<p class="slider-products__description">
+			{%- render 'localized', value: section.settings.description, key: slider_description_key -%}
+		</p>
 	{% endif %}
 
 	<slider-products

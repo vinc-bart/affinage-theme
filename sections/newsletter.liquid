@@ -30,7 +30,7 @@
 							style="--animation-order: {{ forloop.index }};"
 						{% endif %}
 					>
-						{{ block.settings.heading }}
+						{%- render 'localized', value: block.settings.heading, key: 'sections.maison.index.newsletter.heading' -%}
 					</h2>
 				{%- when 'paragraph' -%}
 					<div
@@ -41,7 +41,7 @@
 							style="--animation-order: {{ forloop.index }};"
 						{% endif %}
 					>
-						{{ block.settings.text }}
+						{%- render 'localized', value: block.settings.text, key: 'sections.maison.index.newsletter.paragraph' -%}
 					</div>
 				{%- when 'email_form' -%}
 					<div {{ block.shopify_attributes }}>

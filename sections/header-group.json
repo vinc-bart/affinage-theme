@@ -14,7 +14,7 @@
 				"announcement-cheese": {
 					"type": "announcement",
 					"settings": {
-						"text": "The best cheeses, aged in our cave",
+						"text": "Les meilleurs fromages, affinés dans notre cave",
 						"link": ""
 					}
 				},

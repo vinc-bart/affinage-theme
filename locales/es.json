@@ -63,7 +63,10 @@
     "button_label": "Suscribirse"
   },
   "accessibility": {
+    "skip_links": "Enlaces de salto",
     "skip_to_text": "Ir directamente al contenido",
+    "skip_to_navigation": "Ir directamente a la navegación",
+    "skip_to_footer": "Ir directamente al pie de página",
     "close": "Cerrar",
     "unit_price_separator": "por",
     "vendor": "Proveedor:",
@@ -313,7 +316,26 @@
       "duties_included_taxes_at_checkout_shipping_at_checkout_with_policy_html": "Aranceles incluidos. Impuestos, descuentos y <a href=\"{{ link }}\">envío</a> calculados en la pantalla de pago.",
       "duties_included_taxes_at_checkout_shipping_at_checkout_without_policy": "Aranceles incluidos. Impuestos, descuentos y envío calculados en la pantalla de pago.",
       "taxes_at_checkout_shipping_at_checkout_with_policy_html": "Impuestos, descuentos y <a href=\"{{ link }}\">envío</a> calculados en la pantalla de pago.",
-      "taxes_at_checkout_shipping_at_checkout_without_policy": "Impuestos, descuentos y envío calculados en la pantalla de pago."
+      "taxes_at_checkout_shipping_at_checkout_without_policy": "Impuestos, descuentos y envío calculados en la pantalla de pago.",
+      "free_shipping_unlocked": "Envío en frío gratis desbloqueado.",
+      "free_shipping_remaining_html": "Te faltan {{ amount }} para el envío en frío gratis.",
+      "free_shipping_unlocked_gift_remaining_html": "Envío en frío gratis desbloqueado. Te faltan {{ amount }} para el regalo.",
+      "free_gift_remaining_html": "Te faltan {{ amount }} para el regalo.",
+      "free_gift_unlocked": "Regalo desbloqueado.",
+      "free_gift_unlocked_sample_remaining_html": "Regalo desbloqueado. Te faltan {{ amount }} para las muestras.",
+      "free_sample_remaining_html": "Te faltan {{ amount }} para las muestras gratis.",
+      "free_sample_unlocked": "Muestras gratis desbloqueadas.",
+      "rewards_unlocked": "Todas las recompensas del carrito están desbloqueadas.",
+      "pairing_title": "Agregar un maridaje",
+      "free_gift_badge": "Regalo",
+      "free_gift_add_again": "Agregar el regalo de nuevo",
+      "free_sample_badge": "Muestra gratis",
+      "free_sample_title": "Tus muestras gratis",
+      "free_sample_help": "Elige hasta {{ max }}. Se agregan gratis a tu carrito.",
+      "free_sample_add": "Agregar",
+      "free_sample_remove": "Eliminar",
+      "free_sample_selected": "En tu carrito",
+      "free_sample_max_reached": "Máximo alcanzado. Elimina una muestra para elegir otra."
     },
     "footer": {
       "payment": "Formas de pago"
@@ -355,7 +377,17 @@
       "next_announcement": "Anuncio siguiente",
       "carousel": "Carrusel",
       "announcement": "Anuncio",
-      "announcement_bar": "Barra de anuncios"
+      "announcement_bar": "Barra de anuncios",
+      "free_shipping_from_html": "Envío gratis desde {{ amount }}",
+      "free_shipping_remaining_html": "Te faltan {{ amount }} para el envío gratis",
+      "free_shipping_unlocked": "Envío gratis desbloqueado",
+      "free_gift_from_html": "Regalo desde {{ amount }}",
+      "free_gift_remaining_html": "Te faltan {{ amount }} para tu regalo",
+      "free_gift_unlocked": "Regalo desbloqueado",
+      "free_sample_from_html": "Muestras gratis desde {{ amount }}",
+      "free_sample_remaining_html": "Te faltan {{ amount }} para las muestras gratis",
+      "free_sample_unlocked": "Muestras gratis desbloqueadas",
+      "rewards_unlocked": "Todas las recompensas del carrito desbloqueadas"
     },
     "quick_order_list": {
       "product_total": "Subtotal de productos",
@@ -383,6 +415,119 @@
       "min_error": "Este artículo tiene un mínimo de {{ min }}.",
       "max_error": "Este artículo tiene un máximo de {{ max }}.",
       "step_error": "Solo puedes agregar este artículo en incrementos de {{ step }}"
+    },
+    "maison": {
+      "menu": {
+        "fromages_pate_molle": "Blanda",
+        "fromages_pate_pressee_cuite": "Prensada",
+        "fromages_bleus": "Azul",
+        "fromages_chevre": "Cabra"
+      },
+      "collections": {
+        "featured": {
+          "title": "Quesos de la cava",
+          "description": "Una selección de la cava Maison Affinage: pastas blandas, prensadas, azules y de cabra."
+        }
+      },
+      "announcements": {
+        "announcement_cheese": "Los mejores quesos, afinados en nuestra cava",
+        "announcement_cold_shipping": "Enviado en frío el mismo día"
+      },
+      "chrome": {
+        "footer": {
+          "footer_0": {
+            "heading": "Enlaces rápidos"
+          },
+          "footer_1": {
+            "heading": "Información"
+          },
+          "footer_2": {
+            "heading": "Nuestra casa",
+            "subtext": "<p>Quesos elegidos de pequeños productores, afinados en nuestra cava, cortados al momento y enviados en frío.</p>"
+          },
+          "newsletter_heading": "Suscríbete a nuestros correos"
+        }
+      },
+      "index": {
+        "hero_background_slider": {
+          "text": "Quesos afinados en nuestra cava, cortados al momento y enviados en frío.",
+          "button": "Entrar en la cava"
+        },
+        "promises": {
+          "title": "Desde nuestro obrador",
+          "column1": {
+            "title": "Afinado en cava",
+            "text": "<p>Una afinación lenta, con humedad controlada, hasta que cada pieza está lista para cortar.</p>"
+          },
+          "column2": {
+            "title": "Envío en frío",
+            "text": "<p>Los paquetes isotérmicos salen del obrador el mismo día, para que las cortezas lleguen intactas.</p>"
+          },
+          "column3": {
+            "title": "Notas de maridaje",
+            "text": "<p>Cada queso sale con una nota breve sobre la leche, la textura y qué servir al lado.</p>"
+          }
+        },
+        "collection_list": {
+          "title": "Familias de quesos"
+        },
+        "slider_products": {
+          "title": "Esta semana en la cava",
+          "description": "Una selección rotativa de pastas blandas, prensadas, azules y de cabra."
+        },
+        "brand_story": {
+          "heading": "Afinado, sin atajos",
+          "text": "<p>Maison Affinage elige piezas de pequeños productores y las termina en nuestra cava hasta equilibrar corteza, pasta y perfume. Cortamos al momento, nunca envasadas al vacío con semanas de antelación.</p>",
+          "button": "Descubrir nuestro enfoque"
+        },
+        "newsletter": {
+          "heading": "Cuaderno de cava",
+          "paragraph": "<p>Llegadas de temporada, consejos de cata y ventanas de envío en frío: una carta breve del obrador.</p>"
+        }
+      },
+      "product": {
+        "promises": {
+          "title": "Cómo enviamos el queso",
+          "column_0": {
+            "title": "Embalaje frío",
+            "text": "<p>Embalajes isotérmicos y acumuladores de frío mantienen las cortezas y los azules a la temperatura adecuada durante el transporte.</p>"
+          },
+          "column_1": {
+            "title": "Conservación",
+            "text": "<p>Envuélvelo en papel de queso o papel encerado, refrigéralo y termínalo en los días siguientes a abrirlo.</p>"
+          },
+          "column_2": {
+            "title": "Maridaje",
+            "text": "<p>Cada pieza incluye una nota breve: leche, textura y qué servir al lado.</p>"
+          }
+        },
+        "related_products": {
+          "heading": "También te puede gustar"
+        },
+        "main": {
+          "collapsible_row_0": {
+            "heading": "Leche y origen",
+            "content": "<p>Pregúntanos por el productor, el tipo de leche y la afinación de esta pieza.</p>"
+          },
+          "collapsible_row_1": {
+            "heading": "Envío y conservación",
+            "content": "<p>Enviado en paquete frío. Guárdalo en el frigorífico y sácalo 30 minutos antes de servir.</p>"
+          },
+          "collapsible_row_2": {
+            "heading": "Maridaje",
+            "content": "<p>La nota de cata de cada producto indica el vino, el pan y la fruta que lo acompañan.</p>"
+          },
+          "share": {
+            "label": "Compartir"
+          }
+        }
+      },
+      "cart": {
+        "slider_products": {
+          "title": "Completa la tabla",
+          "description": "Añade una pasta blanda, un azul o un queso de cabra para equilibrar el pedido."
+        }
+      }
     }
   },
   "localization": {
@@ -469,6 +614,7 @@
       "last_name": "Apellido",
       "email": "Correo electrónico",
       "password": "Contraseña",
+      "occupation": "Ocupación",
       "submit": "Crear"
     },
     "reset_password": {

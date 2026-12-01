@@ -261,6 +261,38 @@
             "label": "Colección",
             "info": "Se muestra cuando el carrito lateral está vacío"
           }
+        },
+        "cart_free_gift": {
+          "header": "Regalo incluido",
+          "enabled": {
+            "label": "Activar el regalo incluido"
+          },
+          "product": {
+            "label": "Producto de regalo",
+            "info": "Se añade automáticamente cuando el carrito alcanza el umbral. Combínalo con un descuento automático Compra X obtén Y para que sea gratuito."
+          },
+          "threshold": {
+            "label": "Umbral del regalo incluido",
+            "info": "Importe en la moneda de la tienda (p. ej. 80 para 80 €). Pon 0 para desactivarlo."
+          }
+        },
+        "cart_free_sample": {
+          "header": "Muestras incluidas",
+          "enabled": {
+            "label": "Activar las muestras incluidas"
+          },
+          "collection": {
+            "label": "Colección de muestras",
+            "info": "Productos que el cliente puede elegir en el carrito. Usa productos a 0 € con la etiqueta free-sample."
+          },
+          "threshold": {
+            "label": "Umbral de las muestras incluidas",
+            "info": "Importe en la moneda de la tienda (p. ej. 150 para 150 €). Pon 0 para desactivarlo."
+          },
+          "max": {
+            "label": "Número máximo de muestras",
+            "info": "Número máximo de muestras incluidas que el cliente puede añadir al carrito."
+          }
         }
       }
     },
@@ -442,6 +474,9 @@
     "announcement-bar": {
       "name": "Barra de anuncios",
       "blocks": {
+        "free_shipping": {
+          "name": "Envío gratis"
+        },
         "announcement": {
           "name": "Anuncio",
           "settings": {

@@ -71,7 +71,10 @@
 										class="image-with-text__heading inline-richtext {{ block.settings.heading_size }}"
 										{{ block.shopify_attributes }}
 									>
-										{{ block.settings.heading }}
+										{%- render 'localized',
+											value: block.settings.heading,
+											key: 'sections.maison.index.brand_story.heading'
+										-%}
 									</h2>
 								{%- when 'caption' -%}
 									<p
@@ -82,7 +85,10 @@
 									</p>
 								{%- when 'text' -%}
 									<div class="image-with-text__text rte {{ block.settings.text_style }}" {{ block.shopify_attributes }}>
-										{{ block.settings.text }}
+										{%- render 'localized',
+											value: block.settings.text,
+											key: 'sections.maison.index.brand_story.text'
+										-%}
 									</div>
 								{%- when 'button' -%}
 									{%- if block.settings.button_label != blank -%}
@@ -95,7 +101,13 @@
 											class="button{% if block.settings.button_style_secondary %} button--secondary{% else %} button--primary{% endif %}"
 											{{ block.shopify_attributes }}
 										>
-											{{ block.settings.button_label | escape }}
+											{%- capture story_button -%}
+												{%- render 'localized',
+													value: block.settings.button_label,
+													key: 'sections.maison.index.brand_story.button'
+												-%}
+											{%- endcapture -%}
+											{{ story_button | strip | escape }}
 										</a>
 									{%- endif -%}
 							{%- endcase -%}

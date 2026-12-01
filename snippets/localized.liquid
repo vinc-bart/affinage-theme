@@ -1,0 +1,19 @@
+{%- comment -%}
+	Renders a theme setting in the active locale.
+
+	The setting value is the French source. English and Spanish come from locales
+	when `key` exists. A missing key keeps the setting value.
+
+	Accepts:
+	- value: {String}
+	- key: {String} locale key, for example sections.maison.index.hero_background_slider.text
+{%- endcomment -%}
+{%- liquid
+	assign translated = key | t
+	assign translated_check = translated | downcase
+	if request.locale.iso_code == 'fr' or key == blank or translated_check contains 'translation missing'
+		echo value
+	else
+		echo translated | replace: '&amp;', '&' | replace: '&lt;', '<' | replace: '&gt;', '>' | replace: '&quot;', '"' | replace: '&#39;', "'" | replace: '&apos;', "'"
+	endif
+-%}
