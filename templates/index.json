@@ -26,8 +26,8 @@
 			"settings": {
 				"heading": "Maison Affinage",
 				"heading_size": "h0",
-				"text": "Cheeses aged in our cave, cut to order, and shipped cold.",
-				"button_label": "Shop the cave",
+				"text": "Des fromages affinés dans notre cave, coupés à la commande et expédiés au froid.",
+				"button_label": "Entrer dans la cave",
 				"button_link": "shopify://collections/all",
 				"button_style_secondary": false,
 				"image_overlay_opacity": 50,
@@ -48,8 +48,8 @@
 				"column1": {
 					"type": "column",
 					"settings": {
-						"title": "Cave-aged",
-						"text": "<p>Slow affinage under controlled humidity until each wheel is ready to cut.</p>",
+						"title": "Affiné en cave",
+						"text": "<p>Un affinage lent, sous hygrométrie contrôlée, jusqu'à ce que chaque meule soit prête à être coupée.</p>",
 						"link_label": "",
 						"link": ""
 					}
@@ -57,8 +57,8 @@
 				"column2": {
 					"type": "column",
 					"settings": {
-						"title": "Cold shipping",
-						"text": "<p>Insulated packs leave our atelier the same day so soft rinds arrive intact.</p>",
+						"title": "Expédition froide",
+						"text": "<p>Des colis isothermes quittent l'atelier le jour même, pour que les croûtes fleuries arrivent intactes.</p>",
 						"link_label": "",
 						"link": ""
 					}
@@ -66,8 +66,8 @@
 				"column3": {
 					"type": "column",
 					"settings": {
-						"title": "Pairing notes",
-						"text": "<p>Every cheese ships with a short note on milk, texture, and what to pour beside it.</p>",
+						"title": "Notes d'accord",
+						"text": "<p>Chaque fromage part avec une courte note sur le lait, la texture, et ce qu'il faut verser à côté.</p>",
 						"link_label": "",
 						"link": ""
 					}
@@ -75,7 +75,7 @@
 			},
 			"block_order": ["column1", "column2", "column3"],
 			"settings": {
-				"title": "From our atelier",
+				"title": "Depuis notre atelier",
 				"heading_size": "h2",
 				"image_width": "full",
 				"image_ratio": "adapt",
@@ -121,7 +121,7 @@
 			},
 			"block_order": ["soft", "pressed", "blue", "goat"],
 			"settings": {
-				"title": "Cheese families",
+				"title": "Familles de fromages",
 				"heading_size": "h2",
 				"image_ratio": "portrait",
 				"columns_desktop": 4,
@@ -136,8 +136,8 @@
 		"slider_products": {
 			"type": "slider-products",
 			"settings": {
-				"title": "From the cave this week",
-				"description": "A rotating cut of soft, pressed, blue, and goat cheeses.",
+				"title": "Cette semaine dans la cave",
+				"description": "Une sélection tournante de pâtes molles, pressées, bleus et chèvres.",
 				"collection": "featured",
 				"max_collection": 8,
 				"pagination": false,
@@ -152,21 +152,21 @@
 				"heading": {
 					"type": "heading",
 					"settings": {
-						"heading": "Affinage, not shortcuts",
+						"heading": "L'affinage, sans raccourci",
 						"heading_size": "h1"
 					}
 				},
 				"text": {
 					"type": "text",
 					"settings": {
-						"text": "<p>Maison Affinage selects wheels from small producers, then finishes them in our cave until the rind, paste, and perfume are in balance. We cut to order — never vacuum-packed weeks ahead.</p>",
+						"text": "<p>Maison Affinage choisit des meules chez de petits producteurs, puis les finit dans notre cave jusqu'à l'équilibre de la croûte, de la pâte et du parfum. Nous coupons à la commande, jamais sous vide des semaines à l'avance.</p>",
 						"text_style": "body"
 					}
 				},
 				"button": {
 					"type": "button",
 					"settings": {
-						"button_label": "Discover our approach",
+						"button_label": "Découvrir notre approche",
 						"button_link": "shopify://collections/fromages-francais"
 					}
 				}
@@ -191,14 +191,14 @@
 				"heading": {
 					"type": "heading",
 					"settings": {
-						"heading": "Cave notes",
+						"heading": "Carnet de cave",
 						"heading_size": "h1"
 					}
 				},
 				"paragraph": {
 					"type": "paragraph",
 					"settings": {
-						"text": "<p>Seasonal arrivals, tasting tips, and cold-ship windows — a short letter from the atelier.</p>"
+						"text": "<p>Arrivages de saison, conseils de dégustation et fenêtres d'expédition au froid : une courte lettre de l'atelier.</p>"
 					}
 				},
 				"email_form": {

@@ -1,0 +1,19 @@
+{%- comment -%}
+	Short header label for a menu link. Collection links use sections.maison.menu.
+
+	Accepts:
+	- link: {Link}
+{%- endcomment -%}
+{%- liquid
+	assign menu_label = link.title
+	if link.type == 'collection_link' and link.object.handle != blank
+		assign handle_key = link.object.handle | replace: '-', '_'
+		assign label_key = 'sections.maison.menu.' | append: handle_key
+		assign translated = label_key | t
+		assign translated_check = translated | downcase
+		unless translated_check contains 'translation missing'
+			assign menu_label = translated
+		endunless
+	endif
+-%}
+{{- menu_label | escape -}}

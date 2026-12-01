@@ -21,6 +21,8 @@
 	if section.settings.swipe_on_mobile and section.blocks.size > columns_mobile_int
 		assign show_mobile_slider = true
 	endif
+	assign section_key = section.id | split: '__' | last | replace: '-', '_'
+	assign title_key = 'sections.maison.' | append: template.name | append: '.' | append: section_key | append: '.title'
 -%}
 
 <div class="multicolumn color-{{ section.settings.color_scheme }} gradient{% unless section.settings.background_style == 'none' and settings.text_boxes_border_thickness > 0 or settings.text_boxes_shadow_opacity > 0 %} background-{{ section.settings.background_style }}{% endunless %}{% if section.settings.title == blank %} no-heading{% endif %}">
@@ -33,7 +35,7 @@
 		{%- unless section.settings.title == blank -%}
 			<div class="title-wrapper-with-link title-wrapper--self-padded-mobile title-wrapper--no-top-margin multicolumn__title">
 				<h2 class="title inline-richtext {{ section.settings.heading_size }}">
-					{{ section.settings.title }}
+					{%- render 'localized', value: section.settings.title, key: title_key -%}
 				</h2>
 				{%- if section.settings.button_label != blank and show_mobile_slider -%}
 					<a href="{{ section.settings.button_link }}" class="link underlined-link large-up-hide">
@@ -119,11 +121,20 @@
 								</div>
 							{%- endif -%}
 							<div class="multicolumn-card__info">
+								{%- liquid
+									assign block_key = block.id | replace: '-', '_'
+									assign block_title_key = 'sections.maison.' | append: template.name | append: '.' | append: section_key | append: '.' | append: block_key | append: '.title'
+									assign block_text_key = 'sections.maison.' | append: template.name | append: '.' | append: section_key | append: '.' | append: block_key | append: '.text'
+								-%}
 								{%- if block.settings.title != blank -%}
-									<h3 class="inline-richtext">{{ block.settings.title }}</h3>
+									<h3 class="inline-richtext">
+										{%- render 'localized', value: block.settings.title, key: block_title_key -%}
+									</h3>
 								{%- endif -%}
 								{%- if block.settings.text != blank -%}
-									<div class="rte">{{ block.settings.text }}</div>
+									<div class="rte">
+										{%- render 'localized', value: block.settings.text, key: block_text_key -%}
+									</div>
 								{%- endif -%}
 								{%- if block.settings.link_label != blank -%}
 									<a

@@ -45,34 +45,34 @@
 				"collapsible-row-0": {
 					"type": "collapsible_tab",
 					"settings": {
-						"heading": "Milk & origin",
+						"heading": "Lait et origine",
 						"icon": "dairy",
-						"content": "<p>Ask our counter for the producer, milk type, and aging for this cut.</p>",
+						"content": "<p>Demandez-nous le producteur, le type de lait et l'affinage de cette pièce.</p>",
 						"page": ""
 					}
 				},
 				"collapsible-row-1": {
 					"type": "collapsible_tab",
 					"settings": {
-						"heading": "Shipping & storage",
+						"heading": "Expédition et conservation",
 						"icon": "truck",
-						"content": "<p>Ships cold-packed. Keep refrigerated and bring to room temperature 30 minutes before serving.</p>",
+						"content": "<p>Expédié en colis froid. Gardez au réfrigérateur et sortez 30 minutes avant de servir.</p>",
 						"page": ""
 					}
 				},
 				"collapsible-row-2": {
 					"type": "collapsible_tab",
 					"settings": {
-						"heading": "Pairing",
+						"heading": "Accord",
 						"icon": "heart",
-						"content": "<p>See the tasting note on each product for wine, bread, and fruit ideas.</p>",
+						"content": "<p>La note de dégustation de chaque produit indique le vin, le pain et les fruits à associer.</p>",
 						"page": ""
 					}
 				},
 				"share": {
 					"type": "share",
 					"settings": {
-						"share_label": "Share"
+						"share_label": "Partager"
 					}
 				}
 			},
@@ -108,8 +108,8 @@
 				"column-0": {
 					"type": "column",
 					"settings": {
-						"title": "Cold pack",
-						"text": "<p>Insulated packaging and ice packs keep soft rinds and blues at the right temperature in transit.</p>",
+						"title": "Emballage froid",
+						"text": "<p>Des emballages isothermes et des pains de glace gardent les croûtes fleuries et les bleus à la bonne température pendant le transport.</p>",
 						"link_label": "",
 						"link": ""
 					}
@@ -117,8 +117,8 @@
 				"column-1": {
 					"type": "column",
 					"settings": {
-						"title": "Storage",
-						"text": "<p>Wrap in cheese paper or waxed paper, refrigerate, and finish within a few days of opening.</p>",
+						"title": "Conservation",
+						"text": "<p>Enveloppez dans du papier à fromage ou du papier ciré, gardez au frais, et terminez dans les jours qui suivent l'ouverture.</p>",
 						"link_label": "",
 						"link": ""
 					}
@@ -126,8 +126,8 @@
 				"column-2": {
 					"type": "column",
 					"settings": {
-						"title": "Pairing",
-						"text": "<p>Each cut includes a short note — milk, texture, and what to pour or serve beside it.</p>",
+						"title": "Accord",
+						"text": "<p>Chaque pièce part avec une courte note : lait, texture, et ce qu'il faut servir à côté.</p>",
 						"link_label": "",
 						"link": ""
 					}
@@ -135,7 +135,7 @@
 			},
 			"block_order": ["column-0", "column-1", "column-2"],
 			"settings": {
-				"title": "How we ship cheese",
+				"title": "Comment nous expédions le fromage",
 				"heading_size": "h2",
 				"image_width": "full",
 				"image_ratio": "adapt",
@@ -154,7 +154,7 @@
 		"related-products": {
 			"type": "related-products-slider",
 			"settings": {
-				"heading": "You may also like",
+				"heading": "Vous aimerez aussi",
 				"heading_size": "h2",
 				"products_to_show": 6,
 				"color_scheme": "scheme-1",

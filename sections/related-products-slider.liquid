@@ -25,7 +25,10 @@
 		{% if recommendations.performed and recommendations.products_count > 0 %}
 			{% if section.settings.heading != blank %}
 				<h2 class="slider-products__heading {{ section.settings.heading_size }}">
-					{{ section.settings.heading }}
+					{%- render 'localized',
+						value: section.settings.heading,
+						key: 'sections.maison.product.related_products.heading'
+					-%}
 				</h2>
 			{% endif %}
 
